@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Nike</title>
+</head>
+<body>
+    <img src="img/logo.png" class="logo">
+
+    <div class="caixa-principal">
+        <div class="caixa-texto">
+            <h4>799,99</h4>
+            <h1>Nike Air Zoom</h1>
+            <p>Os tênis da Nike são sinônimo de inovação e qualidade. Com design moderno e tecnologias avançadas,
+                oferecem máximo conforto e suporte para o seu dia a dia ou treinos intensos.</p>
+            <a class="botao-carrinho">Adicionar ao carrinho</a>
+        </div>
+
+        <div class="caixa-imagem">
+            <!-- Tênis verde primeiro -->
+            <img id="verde" src="img/nike1.png" class="imagem-tenis">
+            <!-- Tênis azul em segundo -->
+            <img id="azul" src="img/nike2.png" class="imagem-tenis">
+            <!-- Tênis rosa por último -->
+            <img id="rosa" src="img/nike3.png" class="imagem-tenis">
+        </div>
+    </div>
+
+    <div class="caixa-botoes">
+        <!-- Botões ainda com a mesma ordem -->
+        <div class="botoes verde"></div>
+        <div class="botoes azul"></div>
+        <div class="botoes rosa"></div>
+    </div>
+
+    <script>
+        const verdeBtn = document.querySelector(".verde");
+        const azulBtn = document.querySelector(".azul");
+        const rosaBtn = document.querySelector(".rosa");
+
+        const tenisVerde = document.getElementById("verde");
+        const tenisAzul = document.getElementById("azul");
+        const tenisRosa = document.getElementById("rosa");
+
+        const body = document.body;
+
+        function esconderTodos() {
+            tenisVerde.style.display = "none";
+            tenisAzul.style.display = "none";
+            tenisRosa.style.display = "none";
+        }
+
+        verdeBtn.addEventListener("click", () => {
+            esconderTodos();
+            tenisVerde.style.display = "block";
+            body.style.background = "#ccee66";
+        });
+
+        azulBtn.addEventListener("click", () => {
+            esconderTodos();
+            tenisAzul.style.display = "block";
+            body.style.background = "#58cced";
+        });
+
+        rosaBtn.addEventListener("click", () => {
+            esconderTodos();
+            tenisRosa.style.display = "block";
+            body.style.background = "#ff9eb5";
+        });
+
+        // Início com verde
+        esconderTodos();
+        tenisVerde.style.display = "block";
+        body.style.background = "#ccee66";
+    </script>
+</body>
+</html>

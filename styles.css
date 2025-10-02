@@ -1,0 +1,164 @@
+body {
+    margin: 0;
+    padding: 20px 160px;
+    background: #ccee66;
+    color: white;
+    font-family: "Noto Sans", sans-serif;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    transition: background 0.5s ease;
+}
+
+body::before {
+    content: '';
+    background: #202020;
+    position: absolute;
+    top: 0;
+    left: -600px;
+    transform: rotate(-70deg);
+    width: 100%;
+    height: 120%;
+    z-index: 0;
+}
+
+body::after {
+    content: 'Nike';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(0, 0, 0);
+    font-size: 250px;
+    font-weight: bold;
+    opacity: 0.5;
+    z-index: 0;
+}
+
+.logo {
+    width: 80px;
+    z-index: 2;
+    position: relative;
+}
+
+h4 {
+    font-size: 30px;
+}
+
+h1 {
+    font-size: 80px;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.botao-carrinho {
+    background: #a3be52;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    color: black;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.botao-carrinho:hover {
+    opacity: 0.7;
+}
+
+.imagem-tenis {
+    width: 800px;
+    transform: rotate(-25deg);
+    position: relative;
+    z-index: 1;
+}
+
+.caixa-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 75%;
+    position: relative;
+    z-index: 1;
+}
+
+.caixa-texto {
+    max-width: 500px;
+    z-index: 2;
+}
+
+.caixa-botoes {
+    z-index: 2;
+    position: relative;
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.botoes {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.verde {
+    background: #ccee66;
+}
+
+.azul {
+    background: #58cced;
+}
+
+.rosa {
+    background: #ff9eb5;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+        overflow: auto;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    h4 {
+        font-size: 24px;
+    }
+
+    .caixa-principal {
+        flex-direction: column;
+        justify-content: center;
+        height: auto;
+        gap: 40px;
+    }
+
+    .imagem-tenis {
+        width: 100%;
+        max-width: 350px;
+        transform: rotate(0deg);
+    }
+
+    .caixa-botoes {
+        justify-content: center;
+    }
+
+    .botoes {
+        width: 60px;
+        height: 60px;
+    }
+
+    body::after {
+        font-size: 100px;
+        top: 20%;
+    }
+
+    body::before {
+        display: none;
+    }
+}
